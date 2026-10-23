@@ -107,10 +107,9 @@ def heading(kicker, parts, theme):
     )
     body = (
         f'<text x="0" y="22" class="mono" font-size="12" letter-spacing="1.8" fill="{t["accent"]}">{escape(kicker)}</text>'
-        f'<text x="0" y="66" class="serif" font-size="38" font-weight="500" fill="{t["ink"]}">{spans}</text>'
-        f'<line x1="0" y1="84.5" x2="900" y2="84.5" stroke="{t["line"]}"/>'
+        f'<text x="0" y="64" class="serif" font-size="38" font-weight="500" fill="{t["ink"]}">{spans}</text>'
     )
-    return svg(900, 86, "".join(s for s, _ in parts), body)
+    return svg(900, 76, "".join(s for s, _ in parts), body)
 
 
 HEADINGS = {
