@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">How an engagement works: audit, then implementation, then ongoing</title>
+  <desc id="desc">01 Audit: 1 week, read-only, $5,000 fixed, pilot free. Every fix priced in dollars per month and checked against a golden eval set. 02 Implement: 4 to 8 weeks in your repo, highest-saving fixes first, measured against the baseline. 03 Ongoing: monthly retainer after two or more packages. Inside the audit week: day 1 measure, day 2 attribute, day 3 find, day 4 verify with evals, day 5 rank by dollars.</desc>
+  <defs>
+    <style>
+      .serif { font-family: 'Cormorant Garamond', Copernicus, 'Tiempos Headline', Garamond, Georgia, 'Times New Roman', serif; }
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+    <linearGradient id="flagship" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cc785c" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#cc785c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="440" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="440" fill="#262624"/>
+
+    <text x="40" y="42" class="mono" font-size="12" fill="#a09d96">engagement.flow</text>
+    <text x="1160" y="42" text-anchor="end" class="mono" font-size="12" fill="#85827b">each step fixed-price · quoted separately · none required</text>
+
+    <!-- 01 Audit (flagship) -->
+    <rect x="40" y="64" width="352" height="200" rx="14" fill="#1f1e1b" stroke="#cc785c" stroke-opacity="0.75"/>
+    <rect x="40" y="64" width="352" height="200" rx="14" fill="url(#flagship)"/>
+    <text x="64" y="100" class="mono" font-size="12" fill="#e0906f">01</text>
+    <rect x="276" y="83" width="92" height="24" rx="12" fill="#b05c3d"/>
+    <text x="322" y="99" text-anchor="middle" class="mono" font-size="11" letter-spacing="0.6" fill="#ffffff">PILOT FREE</text>
+    <text x="64" y="140" class="serif" font-size="32" font-weight="500" fill="#faf9f5">Audit</text>
+    <text x="146" y="139" class="mono" font-size="11" fill="#85827b">AI Cost &amp; Reliability</text>
+    <text x="64" y="168" class="mono" font-size="12.5" fill="#e0906f">1 week · read-only · $5,000 fixed</text>
+    <g class="sans" font-size="14" fill="#c2bfb6">
+      <text x="64" y="198">Every fix priced in $/month and ranked,</text>
+      <text x="64" y="220">each checked against a golden eval set.</text>
+      <text x="64" y="242">You keep the report either way.</text>
+    </g>
+
+    <!-- 02 Implement -->
+    <rect x="428" y="64" width="352" height="200" rx="14" fill="#1f1e1b" stroke="#3a3936"/>
+    <text x="452" y="100" class="mono" font-size="12" fill="#7fcfbf">02</text>
+    <rect x="618" y="83" width="138" height="24" rx="12" fill="#30302e" stroke="#3a3936"/>
+    <text x="687" y="99" text-anchor="middle" class="mono" font-size="11" fill="#d6d3cc">follows the audit</text>
+    <text x="452" y="140" class="serif" font-size="32" font-weight="500" fill="#faf9f5">Implement</text>
+    <text x="452" y="168" class="mono" font-size="12.5" fill="#7fcfbf">4–8 weeks · your repo · per package</text>
+    <g class="sans" font-size="14" fill="#c2bfb6">
+      <text x="452" y="198">Highest-saving fixes shipped first,</text>
+      <text x="452" y="220">through your PR review and an eval gate,</text>
+      <text x="452" y="242">measured in $ against the baseline.</text>
+    </g>
+
+    <!-- 03 Ongoing -->
+    <rect x="816" y="64" width="344" height="200" rx="14" fill="#1f1e1b" stroke="#3a3936"/>
+    <text x="840" y="100" class="mono" font-size="12" fill="#e6bd4f">03</text>
+    <rect x="1000" y="83" width="136" height="24" rx="12" fill="#30302e" stroke="#3a3936"/>
+    <text x="1068" y="99" text-anchor="middle" class="mono" font-size="11" fill="#d6d3cc">after 2+ packages</text>
+    <text x="840" y="140" class="serif" font-size="32" font-weight="500" fill="#faf9f5">Ongoing</text>
+    <text x="840" y="168" class="mono" font-size="12.5" fill="#e8a55a">monthly retainer · optional</text>
+    <g class="sans" font-size="14" fill="#c2bfb6">
+      <text x="840" y="198">Cost stays down as usage grows:</text>
+      <text x="840" y="220">monthly review, model upgrades through</text>
+      <text x="840" y="242">the eval gate, pairing with your team.</text>
+    </g>
+
+    <!-- connectors -->
+    <g stroke="#5f5d57" stroke-width="1.5" fill="none">
+      <path d="M394 164 H426"/><path d="M420 159 l6 5 -6 5"/>
+      <path d="M782 164 H814"/><path d="M808 159 l6 5 -6 5"/>
+    </g>
+    <circle r="3.5" fill="#cc785c" cx="394" cy="164" opacity="0">
+      <animate attributeName="cx" values="394;424" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3.5" fill="#5db8a6" cx="782" cy="164" opacity="0">
+      <animate attributeName="cx" values="782;812" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- inside the audit week -->
+    <path d="M216 264 V292" stroke="#cc785c" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <text x="40" y="314" class="mono" font-size="12" fill="#a09d96">audit.plan <tspan fill="#5f5d57"># inside the week, read-only, under NDA</tspan></text>
+
+    <line x1="132" y1="346" x2="1068" y2="346" stroke="#3a3936" stroke-width="2"/>
+    <line x1="132" y1="346" x2="132" y2="346" stroke="#cc785c" stroke-width="2">
+      <animate attributeName="x2" values="132;1068;1068" keyTimes="0;0.75;1" dur="5s" repeatCount="indefinite"/>
+    </line>
+
+    <g text-anchor="middle">
+      <circle cx="132" cy="346" r="7" fill="#262624" stroke="#cc785c" stroke-width="2"/>
+      <text x="132" y="382" class="serif" font-size="19" font-weight="500" fill="#faf9f5">Measure</text>
+      <text x="132" y="404" class="mono" font-size="11" fill="#a09d96">baseline $/outcome</text>
+
+      <circle cx="366" cy="346" r="7" fill="#262624" stroke="#cc785c" stroke-width="2"/>
+      <text x="366" y="382" class="serif" font-size="19" font-weight="500" fill="#faf9f5">Attribute</text>
+      <text x="366" y="404" class="mono" font-size="11" fill="#a09d96">spend by 5 cost layers</text>
+
+      <circle cx="600" cy="346" r="7" fill="#262624" stroke="#cc785c" stroke-width="2"/>
+      <text x="600" y="382" class="serif" font-size="19" font-weight="500" fill="#faf9f5">Find</text>
+      <text x="600" y="404" class="mono" font-size="11" fill="#a09d96">fixes with est. $/month</text>
+
+      <circle cx="834" cy="346" r="7" fill="#262624" stroke="#cc785c" stroke-width="2"/>
+      <text x="834" y="382" class="serif" font-size="19" font-weight="500" fill="#faf9f5">Verify with evals</text>
+      <text x="834" y="404" class="mono" font-size="11" fill="#a09d96">pass rate before / after</text>
+
+      <circle cx="1068" cy="346" r="7" fill="#cc785c" stroke="#cc785c" stroke-width="2"/>
+      <text x="1068" y="382" class="serif" font-size="19" font-weight="500" font-style="italic" fill="#e0906f">Rank by $</text>
+      <text x="1068" y="404" class="mono" font-size="11" fill="#a09d96">fix list + cost model</text>
+    </g>
+    <g class="mono" font-size="10" letter-spacing="1" fill="#85827b" text-anchor="middle">
+      <text x="132" y="330">DAY 1</text><text x="366" y="330">DAY 2</text><text x="600" y="330">DAY 3</text><text x="834" y="330">DAY 4</text><text x="1068" y="330">DAY 5</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="18" fill="none" stroke="#3a3936"/>
+</svg>
