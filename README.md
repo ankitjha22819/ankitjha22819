@@ -1,67 +1,64 @@
 <a href="https://ankitjha.pro">
-  <img src="assets/hero.svg" width="100%" alt="Ankit Jha, AI engineer. Lower your AI bill and protect your margin, without losing quality. Chart: cost per request is $0.0140, cost per successful outcome is $0.0210; the gap is what failed requests cost.">
+  <img src="assets/hero.svg" width="100%" alt="Ankit Jha, AI engineer. Lower your AI bill and protect your margin, without losing quality. Chart: cost per request is $0.0104, cost per successful outcome is $0.0210; the gap is what failed requests cost.">
 </a>
 
 <p align="center">
-  <a href="https://ankitjha.pro/#book"><img src="https://img.shields.io/badge/Get%20a%20free%2030--min%20cost%20check-3FB950?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Get a free 30-minute cost check"></a>
-  <a href="https://ankitjha.pro"><img src="https://img.shields.io/badge/ankitjha.pro-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="ankitjha.pro"></a>
-  <a href="https://ankitjha-consultant.hashnode.dev"><img src="https://img.shields.io/badge/Hashnode-0D1117?style=for-the-badge&logo=hashnode&logoColor=2962FF" alt="Hashnode"></a>
-  <a href="https://linkedin.com/in/22819-ankit-jha"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:contact@ankitjha.pro"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+  <a href="https://ankitjha.pro/#book"><img src="assets/btn/cost-check.svg" alt="Get a free cost check" height="40"></a>
+  <a href="https://ankitjha.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/website-dark.svg"><img src="assets/btn/website-light.svg" alt="ankitjha.pro" height="40"></picture></a>
+  <a href="https://ankitjha-consultant.hashnode.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/hashnode-dark.svg"><img src="assets/btn/hashnode-light.svg" alt="Hashnode" height="40"></picture></a>
+  <a href="https://linkedin.com/in/22819-ankit-jha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/linkedin-dark.svg"><img src="assets/btn/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+  <a href="mailto:contact@ankitjha.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/email-dark.svg"><img src="assets/btn/email-light.svg" alt="Email" height="40"></picture></a>
 </p>
 
 I'm an AI engineer for **Seed–Series B SaaS teams with LLM features in production**. I measure what each feature really costs per *successful* answer, find where quality is slipping, and ship the fixes that pay. Every fix is checked against evals, so the savings never come from worse answers.
 
-**Sound familiar?**
+<img src="assets/quotes.svg" width="100%" alt="Sound familiar? “Our Bedrock bill doubled, and usage didn't.” “Our AI usage is growing, and our gross margin is shrinking.” “Every time we try a cheaper model, someone complains about quality.” “We find out about regressions when customers report them.”">
 
-> *"Our Bedrock bill doubled, and usage didn't."*<br>
-> *"Our AI usage is growing, and our gross margin is shrinking."*<br>
-> *"Every time we try a cheaper model, someone complains about quality."*<br>
-> *"We find out about regressions when customers report them."*
+<a href="https://ankitjha.pro/services/ai-cost-audit#pilot"><img src="assets/pilot.svg" width="100%" alt="Pilot: 1 of 3 places left. Get a free AI cost and reliability audit: every fix priced in dollars per month. You keep the savings; I get a case study, a testimonial and your feedback. Apply for a pilot place."></a>
 
-> [!TIP]
-> **Pilot open: last place left (1 of 3).** The full AI Cost & Reliability Audit, free, in exchange for an anonymized case study, a short testimonial and a 30-minute feedback call. **[Apply for a pilot place →](https://ankitjha.pro/services/ai-cost-audit#pilot)**
+<br>
 
-## How we'd work together
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h/work-dark.svg">
+  <img src="assets/h/work-light.svg" alt="How we'd work together" width="100%">
+</picture>
 
 <img src="assets/engagement.svg" width="100%" alt="01 Audit: 1 week, read-only, $5,000 fixed, pilot free. Every fix priced in $/month and checked against a golden eval set. 02 Implement: 4–8 weeks in your repo, highest-saving fixes first, measured against the baseline. 03 Ongoing: monthly retainer after two or more packages. Audit week: measure, attribute, find, verify with evals, rank by dollars.">
 
-You keep the golden eval set, the cost model and the ranked fix list either way. **[See the audit →](https://ankitjha.pro/services/ai-cost-audit)**
+You keep the golden eval set, the cost model and the ranked fix list either way. Bigger problem is the cloud bill or margin per customer? There are two supporting audits.
 
-Bigger problem is the cloud bill or margin per customer? See the [Cloud Cost Audit](https://ankitjha.pro/services/cloud-cost-audit) or the [SaaS Unit Economics & Margin Audit](https://ankitjha.pro/services/saas-margin-audit).
+<p>
+  <a href="https://ankitjha.pro/services/ai-cost-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/audit-dark.svg"><img src="assets/btn/audit-light.svg" alt="See the AI audit" height="40"></picture></a>
+  <a href="https://ankitjha.pro/services/cloud-cost-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/cloud-audit-dark.svg"><img src="assets/btn/cloud-audit-light.svg" alt="Cloud Cost Audit" height="40"></picture></a>
+  <a href="https://ankitjha.pro/services/saas-margin-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/margin-audit-dark.svg"><img src="assets/btn/margin-audit-light.svg" alt="SaaS Unit Economics and Margin Audit" height="40"></picture></a>
+</p>
 
-## How I think
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<b>Measure cost per successful outcome, not cost per request.</b><br>
-A cheap request that fails costs more than an expensive one that works, in retries, support time and churn.
-</td>
-<td width="50%" valign="top">
-<b>No eval, no cost cut.</b><br>
-A cost cut that quietly lowers quality isn't a saving. Every change is checked against an eval before it's recommended.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<b>Architecture before pricing.</b><br>
-Context size, retries and model routing set the bill before the price per token does.
-</td>
-<td width="50%" valign="top">
-<b>Fixes ship in your codebase, not in a slide deck.</b><br>
-A finding only counts once it's merged, gated by evals and measured against the baseline.
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h/think-dark.svg">
+  <img src="assets/h/think-light.svg" alt="How I think" width="100%">
+</picture>
 
-## Skills
+<img src="assets/principles.svg" width="100%" alt="01 Measure cost per successful outcome, not cost per request: a cheap request that fails costs more than an expensive one that works. 02 No eval, no cost cut: every change is checked against an eval first. 03 Architecture before pricing: context size, retries and model routing set the bill before the price per token does. 04 Fixes ship in your codebase, not in a slide deck: a finding only counts once it's merged, gated by evals and measured against the baseline.">
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h/skills-dark.svg">
+  <img src="assets/h/skills-light.svg" alt="Skills, by outcome" width="100%">
+</picture>
 
 <img src="assets/skills.svg" width="100%" alt="AI cost and unit economics: cost per successful outcome, model routing, prompt caching, context trimming, token and retry budgets, showback, FinOps, SaaS margin per tenant. Evals and reliability: golden eval sets, eval gates in CI, calibrated LLM-as-judge, regression testing, fallbacks and retries, latency budgets. LLM systems: RAG, agents with LangGraph, tool calling, MCP servers, structured outputs, Amazon Bedrock, OpenAI, Anthropic. Observability: LLM tracing, LangSmith, CloudWatch, AWS Cost and Usage Report, Bedrock invocation logs, cost dashboards. Cloud and platform: AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD. Backend and data: Python, FastAPI, TypeScript, Node.js, PostgreSQL, Redis, Kafka, Pinecone. Delivery: discovery and scoping, stakeholder work, written async updates, handover and docs.">
 
-## Latest writing
+<br>
 
-**Engineering Economics** on Hashnode: what LLM features really cost, and how to build them so they hold up in production.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h/writing-dark.svg">
+  <img src="assets/h/writing-light.svg" alt="Latest writing" width="100%">
+</picture>
+
+What LLM features really cost, and how to build them so they hold up in production.
 
 <!-- HASHNODE:START -->
 <table>
@@ -97,12 +94,25 @@ Oct 9, 2026 · 7 min read
 - [The Unit Economics of an LLM Feature](https://ankitjha-consultant.hashnode.dev/the-unit-economics-of-an-llm-feature) <sub>· Sep 26, 2026 · 2 min read</sub>
 <!-- HASHNODE:END -->
 
-**[All articles on Hashnode →](https://ankitjha-consultant.hashnode.dev)**
+<p>
+  <a href="https://ankitjha-consultant.hashnode.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/articles-dark.svg"><img src="assets/btn/articles-light.svg" alt="All articles on Hashnode" height="40"></picture></a>
+</p>
 
-## Hiring?
+<br>
 
-I'm open to **forward-deployed and applied AI engineering roles**, contract or full-time: scoping fuzzy problems with the people who use the system, building the evals, shipping the fix, and staying accountable for the numbers after launch. [Stack, systems and time zone →](https://ankitjha.pro/hire) · email [contact@ankitjha.pro](mailto:contact@ankitjha.pro) for a CV.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h/hiring-dark.svg">
+  <img src="assets/h/hiring-light.svg" alt="Open to applied AI roles" width="100%">
+</picture>
+
+Forward-deployed and applied AI engineering, contract or full-time: scoping fuzzy problems with the people who use the system, building the evals, shipping the fix, and staying accountable for the numbers after launch.
+
+<p>
+  <a href="https://ankitjha.pro/hire"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/hire-dark.svg"><img src="assets/btn/hire-light.svg" alt="Stack, systems and time zone" height="40"></picture></a>
+  <a href="mailto:contact@ankitjha.pro?subject=CV%20request"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/cv-dark.svg"><img src="assets/btn/cv-light.svg" alt="Email for a CV" height="40"></picture></a>
+</p>
 
 ---
 
-<p align="center"><sub>India (IST) · calls Mon–Fri, 9 AM–7 PM IST</sub><br><sub>early morning US East · working hours EU, UAE, Singapore · afternoon ANZ</sub></p>
+<p align="center"><sub>India (IST) · calls Mon–Fri, 9 AM–7 PM IST</sub></p>
+<p align="center"><sub>early morning US East · working hours EU, UAE, Singapore · afternoon ANZ</sub></p>

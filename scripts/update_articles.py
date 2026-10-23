@@ -60,7 +60,7 @@ def card(post):
     return (
         f'<td width="50%" valign="top">\n{cover}'
         f'<a href="{url}"><b>{title}</b></a><br>\n'
-        f'<sub>{meta(post)}</sub>\n</td>'
+        f'{meta(post)}\n</td>'
     )
 
 
