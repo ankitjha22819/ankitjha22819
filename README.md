@@ -1,4 +1,4 @@
-<p><a href="https://ankitjha.pro"><img src="assets/hero.svg" width="100%" alt="Ankit Jha, AI engineer. Lower your AI bill and protect your margin, without losing quality. Chart: cost per request is $0.0104, cost per successful outcome is $0.0210; the gap is what failed requests cost."></a></p>
+<p><a href="https://ankitjha.pro"><img src="assets/hero.svg" width="100%" alt="Ankit Jha · AI cost &amp; reliability for SaaS · Technical advisor to founders. Lower your AI bill and protect your margin, without losing quality. Chart: cost per request is $0.0104, cost per successful outcome is $0.0210; the gap is what failed requests cost."></a></p>
 
 <p align="center">
   <a href="https://ankitjha.pro/#book"><img src="assets/btn/cost-check.svg" alt="Get a free cost check" height="40"></a>
@@ -12,13 +12,13 @@ I'm an AI engineer for **Seed–Series B SaaS teams with LLM features in product
 
 <p><img src="assets/quotes.svg" width="100%" alt="Sound familiar? “Our Bedrock bill doubled, and usage didn't.” “Our AI usage is growing, and our gross margin is shrinking.” “Every time we try a cheaper model, someone complains about quality.” “We find out about regressions when customers report them.”"></p>
 
-<p><a href="https://ankitjha.pro/services/ai-cost-audit#pilot"><img src="assets/pilot.svg" width="100%" alt="Pilot: 1 of 3 places left. Get a free AI cost and reliability audit: every fix priced in dollars per month. You keep the savings; I get a case study, a testimonial and your feedback. Apply for a pilot place."></a></p>
+<p><a href="https://ankitjha.pro/services/ai-cost-audit#pilot"><img src="assets/pilot.svg" width="100%" alt="Pilot: 1 of 2 places left. Get a free AI cost and reliability audit: every fix priced in dollars per month. You keep the savings; I get a case study, a testimonial and your feedback. Apply for a pilot place."></a></p>
 
 <br>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h/work-dark.svg"><img src="assets/h/work-light.svg" alt="How we'd work together" width="100%"></picture></p>
 
-<p><img src="assets/engagement.svg" width="100%" alt="01 Audit: 1 week, read-only, $5,000 fixed, pilot free. Every fix priced in $/month and checked against a golden eval set. 02 Implement: 4–8 weeks in your repo, highest-saving fixes first, measured against the baseline. 03 Ongoing: monthly retainer after two or more packages. Audit week: measure, attribute, find, verify with evals, rank by dollars."></p>
+<p><img src="assets/engagement.svg" width="100%" alt="01 Audit: 1 week, read-only, $5,000 fixed, pilot free. Every fix priced in $/month and checked against a golden eval set. 02 Implement: 4–12 weeks in your repo, highest-saving fixes first, measured against the baseline. 03 Ongoing: monthly retainer after two or more packages. Audit week: measure, attribute, find, verify with evals, rank by dollars."></p>
 
 You keep the golden eval set, the cost model and the ranked fix list either way. Bigger problem is the cloud bill or margin per customer? There are two supporting audits.
 

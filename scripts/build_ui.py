@@ -9,7 +9,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent / "assets"
 
-PILOT_PLACES = "1 of 3 places left"
+PILOT_PLACES = "1 of 2 places left"
 
 SERIF = "'Cormorant Garamond', Copernicus, 'Tiempos Headline', Garamond, Georgia, 'Times New Roman', serif"
 SANS = "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
