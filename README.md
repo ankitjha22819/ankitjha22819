@@ -8,7 +8,7 @@
   <a href="mailto:contact@ankitjha.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/email-dark.svg"><img src="assets/btn/email-light.svg" alt="Email" height="40"></picture></a>
 </p>
 
-I'm an AI engineer for **Seed–Series B SaaS teams with LLM features in production**. I measure what each feature really costs per *successful* answer, find where quality is slipping, and ship the fixes that pay. Every fix is checked against evals, so the savings never come from worse answers.
+I'm a technical advisor to founders of **Seed–Series B SaaS companies with LLM features in production**. I measure what each feature really costs per *successful* answer, find where quality is slipping, and ship the fixes that pay. Every fix is checked against evals, so the savings never come from worse answers.
 
 <p><img src="assets/quotes.svg" width="100%" alt="Sound familiar? “Our Bedrock bill doubled, and usage didn't.” “Our AI usage is growing, and our gross margin is shrinking.” “Every time we try a cheaper model, someone complains about quality.” “We find out about regressions when customers report them.”"></p>
 
@@ -20,7 +20,7 @@ I'm an AI engineer for **Seed–Series B SaaS teams with LLM features in product
 
 <p><img src="assets/engagement.svg" width="100%" alt="01 Audit: 1 week, read-only, $5,000 fixed, pilot free. Every fix priced in $/month and checked against a golden eval set. 02 Implement: 4–12 weeks in your repo, highest-saving fixes first, measured against the baseline. 03 Ongoing: monthly retainer after two or more packages. Audit week: measure, attribute, find, verify with evals, rank by dollars."></p>
 
-You keep the golden eval set, the cost model and the ranked fix list either way. Bigger problem is the cloud bill or margin per customer? There are two supporting audits.
+You keep the golden eval set, the cost model and the ranked fix list either way. Bigger problem is the cloud bill or margin per customer? There are two supporting audits. And if you'd rather have an extra pair of hands than a report, I also work forward-deployed, embedded with your engineers and shipping in your repo.
 
 <p>
   <a href="https://ankitjha.pro/services/ai-cost-audit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn/audit-dark.svg"><img src="assets/btn/audit-light.svg" alt="See the AI audit" height="40"></picture></a>
